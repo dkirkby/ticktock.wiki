@@ -1,4 +1,4 @@
-# Punchlist of Changes to make to the prototype PCB
+# Changes for final PCB
 
 * Move 10uF cap closer to FTDI chip
 * Eliminate traces under BMP180 and extend pads outside footprint
