@@ -2,4 +2,4 @@ The sensor block was originally machined to give a tight fit on the TO-46 metal 
  * TO-46 OD is 0.178-0.188" (from datasheet)
  * enlarge hole using #7 drill bit = 0.201"
  * allows for 9mil of insulation
- * [3M polyimide tape](http://solutions.3m.com/wps/portal/3M/en_US/Electronics_NA/Electronics/Products/Product_Catalog/~/3M-Polyimide-Film-Tape-5413-Amber?N=4294412930+5153906&&Nr=AND\(hrcy_id%3AFFRTW83JQ0gs_6SD2F0JS42_N2RL3FHWVK_GPD0K8BC31gv\)&rt=d) is 2.7mil thick, so a 3x wrapping should give a good fit
+ * 3M polyimide tape #5413 is 2.7mil thick, so a 3x wrapping should give a good fit
