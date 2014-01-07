@@ -13,11 +13,12 @@ The thermistor is a non-polar temperature measurement device.  One pin is ground
 ## Cable
 The block cable bundles all the wires together and sends them to the board on a Mini-DIN-6 male connector.  The pinout is shown below.  The wires inside the cable used in this project are color coded.
 
+* Pin 1 (Black) is connected to the LED anode
+* Pin 2 (Brown) is connected to the LED cathode (tab)
+* Pin 3 (Red) is connected to Photodiode anode (tab)
+* Pin 4 (Orange) is connected to the Thermistor
+* Pin 5 (Yellow) is connected to ground
+* Pin 6 (Green) is connected to ground
+
 ![Mini-DIN-6 Pinout](http://www.i2cchip.com/minidin_male_large.gif)
 
-Pin 1 (Black) is connected to the LED anode
-Pin 2 (Brown) is connected to the LED cathode (tab)
-Pin 3 (Red) is connected to Photodiode anode (tab)
-Pin 4 (Orange) is connected to the Thermistor
-Pin 5 (Yellow) is connected to ground
-Pin 6 (Green) is connected to ground
