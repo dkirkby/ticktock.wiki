@@ -9,4 +9,6 @@
 * Add keep-away under metal coax connector bodies
 * Remove BMP carrier board header
 * Pull RS232 connector back to PCB edge
+* Select RS232 gender and Tx/Rx swap to match most commonly available RS232 cable type
 * Finalize diode amplifier feedback (100K?) and capacitance
+* Add pushbutton tied to unused digital input (eg, to trigger bootloader) ?
