@@ -12,3 +12,6 @@
 * Select RS232 gender and Tx/Rx swap to match most commonly available RS232 cable type
 * Finalize diode amplifier feedback (100K?) and capacitance
 * Add pushbutton tied to unused digital input (eg, to trigger bootloader) ?
+* Add regulator for board power (or is FTDI output already regulated)?
+* Add voltage reference for ADC?
+* Remove PWM option for changing IR output level?
