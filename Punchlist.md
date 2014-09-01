@@ -4,7 +4,7 @@
 * Eliminate traces under BMP180 and extend pads outside footprint
 * Add silkscreen (including marker for SPI polarity)
 * Swap TX0 and RX0
-* Add RH sensor
+* Replace BMP180 with [BME280](http://www.bosch-sensortec.com/de/homepage/products_3/environmental_sensors_1/bme280/bme280_1), which includes integrated humidity sensor (or add separate Honeywell RH sensor, as in prototype?)
 * Measure power consumption: ok with USB?
 * Add keep-away under metal coax connector bodies
 * Remove BMP carrier board header
@@ -15,3 +15,4 @@
 * Add regulator for board power (or is FTDI output already regulated)?
 * Add voltage reference for ADC?
 * Remove PWM option for changing IR output level?
+* Add header or connector for optional ADC inputs (will need to figure out how these are powered relative to ADC ref)
