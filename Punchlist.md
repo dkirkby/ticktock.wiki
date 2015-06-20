@@ -1,18 +1,18 @@
-# Changes for final PCB
+ # Changes for final PCB
 
-* Move 10uF cap closer to FTDI chip
-* Eliminate traces under BMP180 and extend pads outside footprint
-* Add silkscreen (including marker for SPI polarity)
-* Swap TX0 and RX0
-* Replace BMP180 with [BME280](http://www.bosch-sensortec.com/de/homepage/products_3/environmental_sensors_1/bme280/bme280_1), which includes integrated humidity sensor (or add separate Honeywell RH sensor, as in prototype?)
-* Measure power consumption: ok with USB?
-* Add keep-away under metal coax connector bodies
-* Remove BMP carrier board header
-* Pull RS232 connector back to PCB edge
-* Select RS232 gender and Tx/Rx swap to match most commonly available RS232 cable type
-* Finalize diode amplifier feedback (100K?) and capacitance
-* Add pushbutton tied to unused digital input (eg, to trigger bootloader) ?
-* Add regulator for board power (or is FTDI output already regulated)?
-* Add voltage reference for ADC?
-* Remove PWM option for changing IR output level?
-* Add header or connector for optional ADC inputs (will need to figure out how these are powered relative to ADC ref)
+- [ ] Move 10uF cap closer to FTDI chip
+- [ ] Eliminate traces under BMP180 and extend pads outside footprint
+- [ ] Add silkscreen (including marker for SPI polarity)
+- [ ] Swap TX0 and RX0
+- [ ] Replace BMP180 with [BME280](http://www.bosch-sensortec.com/de/homepage/products_3/environmental_sensors_1/bme280/bme280_1), which includes integrated humidity sensor (or add separate Honeywell RH sensor, as in prototype?)
+- [ ] Measure power consumption: ok with USB?
+- [ ] Add keep-away under metal coax connector bodies
+- [x] Remove BMP carrier board header (Commit: c064239)
+- [x] Pull RS232 connector back to PCB edge (Commit: c064239)
+- [ ] Select RS232 gender and Tx/Rx swap to match most commonly available RS232 cable type
+- [ ] Finalize diode amplifier feedback (100K?) and capacitance
+- [ ] Add pushbutton tied to unused digital input (eg, to trigger bootloader) ?
+- [ ] Add regulator for board power (or is FTDI output already regulated)?
+- [ ] Add voltage reference for ADC?
+- [ ] Remove PWM option for changing IR output level?
+- [ ] Add header or connector for optional ADC inputs (will need to figure out how these are powered relative to ADC ref)
