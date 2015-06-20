@@ -4,6 +4,7 @@
 - [ ] Eliminate traces under BMP180 and extend pads outside footprint
 - [ ] Add silkscreen (including marker for SPI polarity)
 - [ ] Swap TX0 and RX0
+- [ ] Use [this cable](http://www.amazon.com/Serial-Modem-Cable-Female-RS232/dp/B0026KE4CM/ref=sr_1_33?ie=UTF8&qid=1434837167&sr=8-33&keywords=null+modem+db9)
 - [ ] Replace BMP180 with [BME280](http://www.bosch-sensortec.com/de/homepage/products_3/environmental_sensors_1/bme280/bme280_1), which includes integrated humidity sensor (or add separate Honeywell RH sensor, as in prototype?)
 - [ ] Measure power consumption: ok with USB?
 - [ ] Add keep-away under metal coax connector bodies
