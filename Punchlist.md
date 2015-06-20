@@ -1,6 +1,6 @@
 ### Changes for final PCB
 
-- [ ] Move 10uF cap closer to FTDI chip
+- [x] Move 10uF cap closer to FTDI chip (Commit: c462c1e)
 - [ ] Eliminate traces under BMP180 and extend pads outside footprint
 - [ ] Add silkscreen (including marker for SPI polarity)
 - [ ] Swap TX0 and RX0
