@@ -10,7 +10,6 @@
 - [ ] Add keep-away under metal coax connector bodies
 - [x] Remove BMP carrier board header (Commit: c064239)
 - [x] Pull RS232 connector back to PCB edge (Commit: c064239)
-- [ ] Select RS232 gender and Tx/Rx swap to match most commonly available RS232 cable type
 - [ ] Finalize diode amplifier feedback (100K?) and capacitance
 - [ ] Add pushbutton tied to unused digital input (eg, to trigger bootloader) ?
 - [ ] Add regulator for board power (or is FTDI output already regulated)?
