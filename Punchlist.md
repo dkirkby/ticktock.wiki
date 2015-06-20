@@ -1,4 +1,4 @@
- # Changes for final PCB
+# Changes for final PCB
 
 - [ ] Move 10uF cap closer to FTDI chip
 - [ ] Eliminate traces under BMP180 and extend pads outside footprint
