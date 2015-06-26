@@ -16,3 +16,5 @@
 - [ ] Add voltage reference for ADC?
 - [ ] Remove PWM option for changing IR output level? (Wont fix in hardware because this has been tested, don't use PWM in software)
 - [ ] Add header or connector for optional ADC inputs (will need to figure out how these are powered relative to ADC ref)
+
+Note: Thanks to [Makezine](http://makezine.com/projects/make-36-boards/make-your-own-dmn-board-part-3-silkscreen-and-gerbers/) for the board tips.
